@@ -1,0 +1,14 @@
+body{
+    background-color: yellowgreen;
+}
+h1{
+    color: midnightblue;
+}
+p{
+    color: blue;
+    background-color: aquamarine;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
